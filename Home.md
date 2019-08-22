@@ -1,11 +1,11 @@
 Welcome to the FirstRepo wiki!
 
 Ask Questions
-Do brain stroming sessions
+**Do brain stroming sessions**
 
-Objective
-Constraints
-Functions
+1. Objective
+1. Constraints
+1. Functions
 
 
 
